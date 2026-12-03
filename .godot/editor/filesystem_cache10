@@ -1,3 +1,7 @@
 78098b89c88a74ebe8c20117b8754620
-::res://::1796264592
+::res://::1796268313
 icon.svg::CompressedTexture2D::8888707696009706552::1796264589::1796264593::1::::<><><>0<>0<>45fdd098d58f447077fcdf0bf2d2e556<>res://.godot/imported/icon.svg-218a8f2b3041327d8a5756f3a245f83b.ctex::
+README.md::TextFile::-1::1796264748::0::1::::<><><>0<>0<><>::
+player.gd::GDScript::1728310533835990679::1796268368::0::1::::<>CharacterBody3D<><>0<>0<><>::
+player.tscn::PackedScene::1279433757700546168::1796268176::0::1::::<><><>0<>0<><>::uid://yvha0oauvv72::::res://player.gd
+world.tscn::PackedScene::3141990842793365705::1796268368::0::1::::<><><>0<>0<><>::uid://sh1c7v4yai45::::res://player.tscn

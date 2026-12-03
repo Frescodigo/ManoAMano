@@ -1,0 +1,10 @@
+Node3D
+ShapeCast3D
+CSGBox3D
+CSGCombiner3D
+DirectionalLight3D
+MeshInstance3D
+CollisionShape3D
+Camera3D
+CharacterBody3D
+StaticBody3D
